@@ -1,3 +1,16 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.png binary
+*.jpg binary
+*.ico binary
+*.icns binary
+*.woff2 binary
+*.ttf binary
+*.pdf binary
+*.zip binary
+*.xlsx binary
+*.docx binary
 bin/agent-team text eol=lf
 bin/orca-ensemble text eol=lf
 # cmd reads a batch file with Windows line endings; kept as they are, never converted.
